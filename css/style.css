@@ -189,10 +189,6 @@ background-color: #000;
   transform: scale(0.5);
   transform-origin: top center;
 }
-/* スマホ用カウンター：通常は非表示 */
-.mobile-counter {
-  display: none;
-}
 
 /* ========== RIGHT ========== */
 .right {
@@ -554,41 +550,48 @@ font-size: 10px;
   border-radius: 50%;
 
   transition: 0.3s;
-}
-#stage .stage-box {
+}#stage .stage-box {
   width: 90%;
   margin-left: auto;
   margin-right: auto;
-  
 }
 
-#stage .mobile-counter {
-  width: 100%;
-  margin: 20px 0;
-  padding: 0;
+/* スマホ用カウンターボックス */
+#counter {
   display: flex;
   justify-content: center;
   align-items: center;
-  box-sizing: border-box;
+  padding: 30px 0;
 }
 
-#stage .mobile-counter a {
+/* カウンターの配置 */
+#counter .mobile-box {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#counter .mobile-counter {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+#counter .mobile-counter a {
   display: flex;
   justify-content: center;
   align-items: center;
   margin: 0;
 }
 
-#stage .mobile-counter .f-counter {
+/* カウンターの大きさ */
+#counter .f-counter {
   display: inline-block;
   transform: scale(0.8);
   transform-origin: center center;
 }
-
-  #stage {
-    border-radius: 30px;
-  }
-
 }
 
 @media (min-width: 769px) {
