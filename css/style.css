@@ -85,6 +85,8 @@ background-color: #000;
   color: #000;
   border-color: #fff;
 }
+
+
 /* ========== LAYOUT ========== */
 .layout {
   display: flex;
@@ -181,6 +183,17 @@ background-color: #000;
 .profile-x a:hover img {
   filter: brightness(0);
 }
+
+.f-counter {
+  display: inline-block;
+  transform: scale(0.5);
+  transform-origin: top center;
+}
+/* スマホ用カウンター：通常は非表示 */
+.mobile-counter {
+  display: none;
+}
+
 /* ========== RIGHT ========== */
 .right {
   margin-left: 40vw;
@@ -536,7 +549,12 @@ font-size: 10px;
 
   transition: 0.3s;
 }
-
+  .mobile-counter {
+    display: block;
+    text-align: center;
+    margin: 40px auto;
+      transform: scale(1.2);
+  }
 }
 
 @media (min-width: 769px) {
